@@ -1,0 +1,70 @@
+.containerContainerRemember {
+  display: flex;
+  gap: 250px;
+}
+
+.containerRemember {
+  display: flex;
+  gap: 8px;
+}
+
+.buttonEnter {
+  background: #084fbe;
+  color: white;
+  padding: 5px 60px;
+  border-radius: 50px;
+  font-weight: 700;
+  border: none;
+  font-size: 16px;
+  &:hover {
+    cursor: pointer;
+    background-color: #1f64d3;
+  }
+  &:active {
+    cursor: default;
+    background: #084fbe;
+  }
+}
+
+.continueWith {
+  margin: 20px 0px;
+  text-align: center;
+  &::before {
+    content: "─────────────   ";
+  }
+  &::after {
+    content: "   ─────────────";
+  }
+}
+
+.butao {
+  border: 2px solid rgb(225, 225, 225);
+  padding: 0px 70px;
+  border-radius: 25px;
+  background: none;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: Calibri;
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+  &:hover {
+    color: rgb(55, 55, 55);
+    background: rgb(247, 247, 247);
+  }
+  &:active {
+    cursor: default;
+    background: rgb(242, 242, 242);
+  }
+}
+
+.alinhar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.icons {
+  width: 30px;
+  height: 30px;
+}

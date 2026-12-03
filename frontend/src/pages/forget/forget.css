@@ -1,0 +1,85 @@
+body {
+  place-items: center;
+  height: 100vh;
+  align-content: center;
+}
+
+.titulo {
+  font-size: 64px;
+  margin: 0px;
+}
+
+.font {
+  font-family:
+    "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", "Lucida Sans",
+    Arial, sans-serif;
+}
+
+.teste {
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.inputText {
+  align-content: center;
+  resize: none;
+  padding: 5px;
+  border: none;
+  border: 2px solid;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.noConta {
+  text-align: center;
+  margin: 25px 0px;
+}
+
+.containerMethods {
+  justify-self: center;
+  display: flex;
+  gap: 60px;
+}
+
+.containerInputs {
+  margin: 50px 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 0px;
+}
+
+.inputTitulo {
+  font-size: 24px;
+  margin: 10px 0px;
+}
+
+.subTitulo {
+  font-size: 24px;
+  color: rgb(90, 90, 90);
+}
+
+#remember {
+  border: none;
+}
+
+.forgetPass {
+  margin: 0px;
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+.f2 {
+  text-decoration: none;
+  &:hover {
+    text-decoration: underline;
+  }
+}
+
+#remember {
+  transform: scale(1.5);
+}
